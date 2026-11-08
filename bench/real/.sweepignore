@@ -1,0 +1,1 @@
+bench/real/pdfs/*.pdf # intentional painted-over benchmark corpus used by bench/real.mjs

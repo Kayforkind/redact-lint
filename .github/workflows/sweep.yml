@@ -50,6 +50,7 @@ jobs:
         continue-on-error: true
         with:
           changed-only: false
+          ignore-file: bench/real/.sweepignore
           paths: ${{ inputs.paths || '**/*.pdf' }}
       - name: Open, update or close the sweep issue
         if: always()
